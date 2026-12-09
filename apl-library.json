@@ -1,20 +1,20 @@
 {
-  "name": "delegator_py",
-  "package": "delegator.py",
-  "version": "1.0.0",
-  "title": "مكتبة delegator_py — مكتبة delegator للغة APL للغة APL",
-  "description": "مكتبة delegator للغة APL. كلمات عربية للغة APL تلف حزمة delegator.",
-  "entry": "delegator_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "delegator.py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "delegator_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-delegator_py"
+ "name": "delegator_py",
+ "package": "delegator.py",
+ "version": "1.0.0",
+ "title": "مكتبة delegator_py للغة APL",
+ "description": "مكتبة delegator للغة APL. كلمات عربية للغة APL تلف حزمة delegator.",
+ "entry": "delegator_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "delegator.py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "delegator_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-delegator_py"
 }
